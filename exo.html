@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Web Design - Exercise</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #333;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      border-bottom: 1px solid #ddd;
+    }
+    header .logo {
+      font-weight: bold;
+    }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+    nav a {
+      text-decoration: none;
+      color: #333;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+      align-items: center;
+      background: #222;
+      color: #fff;
+      padding: 40px 20px;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      margin: 0 0 10px;
+    }
+    .hero p {
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    .hero .edition {
+      font-weight: bold;
+      color: #b300b3;
+      margin-top: 10px;
+    }
+    .hero img {
+      max-width: 100%;
+      border: 1px solid #ccc;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px 20px;
+      background: #f9f9f9;
+    }
+    .feature {
+      text-align: center;
+      padding: 20px;
+      border: 1px solid #ddd;
+      background: #fff;
+    }
+    .feature h3 {
+      margin: 10px 0;
+    }
+    .feature p {
+      font-size: 0.9rem;
+      color: #555;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #777;
+      border-top: 1px solid #ddd;
+    }
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }	
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">RWD EDUCATION</div>
+    <nav>
+      <ul>
+        <li><a href="#">ABOUT</a></li>
+        <li><a href="#">REVIEWS</a></li>
+        <li><a href="#">CHAPTER LIST</a></li>
+        <li><a href="#">BUY</a></li>
+        <li><a href="#">CODE</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Responsive Web Design<br>with HTML5 CSS</h1>
+      <p>Since 2012, <em>Responsive Web Design with HTML5 and CSS</em> by Ben Frain has been Packt Publishing’s best-selling book on Responsive Web Design. Now there’s a completely updated 4th Edition for 2022 and beyond!</p>
+      <div class="edition">4TH EDITION</div>
+    </div>
+    <div>
+      <img src="cover.png" alt="Book Cover">
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <h3>400+ INFO PACKED PAGES</h3>
+      <p>CSS Layers, Color Functions, Media Queries, SVG, animations, transforms, accessibility, Flexbox, Grid, Scroll snap and much more.</p>
+    </div>
+    <div class="feature">
+      <h3>SAMPLE CODE</h3>
+      <p>Each chapter has associated code examples to follow along with, so you get the source code for this site which utilizes many of the techniques you’ll master.</p>
+    </div>
+    <div class="feature">
+      <h3>LATEST EDITION</h3>
+      <p>The 4th Edition of Packt’s best-selling Responsive Web Design title since 2012. Updated in 2022 to include all the new and essential CSS and HTML features.</p>
+    </div>
+    <div class="feature">
+      <h3>IS IT FOR YOU?</h3>
+      <p>Are you a full-stack developer who needs to boost their front-end skills? Or maybe you have done a little website building but need a deep understanding of how responsive design works? This book is for you.</p>
+    </div>
+    <div class="feature">
+      <h3>WHAT WILL YOU LEARN?</h3>
+      <p>Understand the most fundamental parts of building a modern web site or application that works across all devices. Learn best approaches for fast and accessible websites that work on latest iPhone or Android as desktop computer.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Responsive Web Design Exercise</p>
+  </footer>
+</body>
+</html>
+
